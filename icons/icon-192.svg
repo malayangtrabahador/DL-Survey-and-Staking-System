@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0F6E56"/>
+  <!-- Pole vertical line -->
+  <line x1="96" y1="30" x2="96" y2="162" stroke="white" stroke-width="10" stroke-linecap="round"/>
+  <!-- Crossarms -->
+  <line x1="62" y1="62" x2="130" y2="62" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <line x1="68" y1="88" x2="124" y2="88" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <!-- Guy wire suggestion -->
+  <line x1="96" y1="75" x2="62" y2="130" stroke="rgba(255,255,255,0.5)" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <!-- GPS ping -->
+  <circle cx="148" cy="44" r="10" fill="#9FE1CB" opacity="0.9"/>
+  <circle cx="148" cy="44" r="5" fill="white"/>
+</svg>
